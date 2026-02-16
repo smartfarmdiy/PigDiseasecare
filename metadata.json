@@ -1,0 +1,7 @@
+{
+  "name": "Smart Pig Care AI",
+  "description": "An AI-powered dashboard for detecting pig diseases using computer vision and Gemini API. Features include real-time webcam analysis, batch file uploads, and a comprehensive health database.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
