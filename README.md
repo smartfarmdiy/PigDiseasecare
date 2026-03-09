@@ -1,7 +1,5 @@
-<div align="center">
-![634853826_884917581082866_4507434260035598750_n](https://github.com/user-attachments/assets/47179761-2e93-4147-92aa-5d5973abd9ad)
 
-</div>
+![634853826_884917581082866_4507434260035598750_n](https://github.com/user-attachments/assets/023c160f-d1dc-4192-99fc-b12eff537ab4)
 
 # Run and deploy your AI Studio app
 
